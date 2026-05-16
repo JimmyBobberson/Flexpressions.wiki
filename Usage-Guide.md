@@ -41,6 +41,7 @@ I told you Whiteboard was easy! We can also put Whiteboard expressions into [Fun
 
 ```
 Function f = (Flex.x ^ 2) + (Flex.y ^ 2); // creates f(x, y) = x^2 + y^2. 
+
 Function g = new Function(cubic, "g");    // creates g(z) = z^3 + 2z + 7. constructor allows custom function name, while first param takes 
                                           // an expression, which could be written in whiteboard or just be a reference to another expression. 
 ```
@@ -51,6 +52,7 @@ On paper, for a function f(x) = x^2, you would write f(2) = 4. Instead of using 
 
 ```
 double fResult = f[1,2] // computes f(1, 2), aka 1^2 + 2^2, which is 5. 
+
 double gResult = g[3]   // computes g(3), aka 3^3 + 2(3) + 7, which is 40.
 ```
 
