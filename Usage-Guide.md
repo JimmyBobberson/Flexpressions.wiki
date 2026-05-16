@@ -37,7 +37,7 @@ PolyEx single = Flex.t + Flex.t;                 // creates 2t
 ```
 [[Polynomials (PolyEx)]] handle combining like terms and ordering expressions so no worries there! 
 
-Sorry to burst your bubble, but for the most part, all you can do with polynomials is operations with other expressions. That said, now that we know how to compose expressions, we can talk about evaluating them.
+Sorry to burst your bubble, but (for the most part) all you can do with lone polynomials is operations with other expressions. That said, now that we know how to compose expressions, we can talk about evaluating them.
 
 ## Functions
 
