@@ -38,7 +38,7 @@ Sorry to burst your bubble, but for the most part, all you can do with polynomia
 
 ## Functions
 
-I told you Whiteboard was easy! We can put Whiteboard expressions into [Functions] directly:
+I told you Whiteboard was easy! We can put Whiteboard expressions into [[Functions]] directly:
 
 ```
 Function f = (Flex.x ^ 2) + (Flex.y ^ 2); // creates f(x, y) = x^2 + y^2. 
