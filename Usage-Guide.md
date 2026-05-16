@@ -50,9 +50,9 @@ Function g = new Function(cubic, "g");    // creates g(z) = z^3 + 2z + 7. constr
                                           // an expression, which could be written in whiteboard or just be a reference to another expression. 
 ```
 
-Functions are used to evaluate expressions at specific points (specific input values for the expression's independent variables). Let's continue to use `f` and `g` from the previous snippet. 
+[[Functions]] are used to evaluate expressions at specific points (specific input values for the expression's independent variables). Let's continue to use `f` and `g` from the previous snippet. 
 
-On paper, for a function f(x) = x^2, you would write f(2) = 4. Instead of using parenthesis, Flexpressions are evaluated using the array index operator `[]`. Note that expressions by themselves cannot be evaluated, but Functions can. Here's how this looks:
+On paper, for a function f(x) = x^2, you would write f(2) = 4. Instead of using parenthesis, Flexpressions are evaluated using the array index operator `[]`. Note that expressions by themselves cannot be evaluated, but [[Functions]] are used to evaluate expressions. Here's how this looks:
 
 ```
 double fResult = f[1,2] // computes f(1, 2), aka 1^2 + 2^2, which is 5. 
