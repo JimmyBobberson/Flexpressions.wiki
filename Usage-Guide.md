@@ -1,4 +1,7 @@
-The main way to use Flexpressions is with Whiteboard: a special, simple syntax for constructing expressions. 
+## Introduction
+
+The main way to use Flexpressions is with Whiteboard: a special, simple syntax for constructing expressions. If the tool is good, this guide should give you deja vu, as it doesn't seek to make new structures but adapt those from standard algebra.
+
 This page covers most Flexpressions use cases, but there is also an [[Advanced Usage Guide]], and many implementation details and API features are omitted from this basic guide.
 
 ## Using Whiteboard
