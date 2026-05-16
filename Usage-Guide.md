@@ -1,4 +1,4 @@
-# The main way to use Flexpressions is with Whiteboard: a special, simple syntax for constructing expressions. 
+The main way to use Flexpressions is with Whiteboard: a special, simple syntax for constructing expressions. 
 
 ## How To Use Whiteboard
 
