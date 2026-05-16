@@ -56,7 +56,7 @@ double fResult = f[1,2] // computes f(1, 2), aka 1^2 + 2^2, which is 5.
 double gResult = g[3]   // computes g(3), aka 3^3 + 2(3) + 7, which is 40.
 ```
 
-Functions adapt to the variables they contain. Even though `f` contains _x_ and _y_, and `g` contains _z_, you are able to evaluate the functions by only taking into account the variables you know the function contains. If a function `p` only contains _x_ and _z_, you would pass inputs into `p` the same way you would for `f`, which only takes _x_ and _y_. Flex variables are always ordered _x, y, z, t_. Polynomial expressions are also ordered similarly. You must pass inputs in this fixed order. 
+Functions adapt to the variables they contain. Even though `f` contains _x_ and _y_, and `g` only contains _z_, you are able to evaluate the functions by only taking into account the variables you know the function contains. If a function `p` contains _x_ and _z_, you would pass inputs into `p` the same way you would for `f`, which takes _x_ and _y_. Flex variables are always ordered _x, y, z, t_. Polynomial expressions are also ordered similarly. You must pass inputs in this fixed order. 
 _For more info on this and other technical stuff, take a peek at the other pages in this wiki._
 
 You can change the expression attached to a function at any time by modifying the Expression parameter:
