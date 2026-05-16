@@ -92,7 +92,9 @@ Console.WriteLine(g);                   // "g(y) = y^99" (note: this used to be 
 
 ## End
 
-Congrats! You now know how to use Whiteboard. To get the most out of Flexpressions, take a look at the [[Advanced Usage Guide]]!
+Congrats! You now know how to use Whiteboard. 
+
+To get the most out of Flexpressions, take a look at the [[Advanced Usage Guide]]!
 
 
 
