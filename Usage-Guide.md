@@ -30,14 +30,15 @@ Again, the result of these operators is some sort of expression. Here are some e
 PolyEx quadratic = Flex.x ^ 2;                   // creates x^2. (okay to skip parenthesis since it is all alone)
 PolyEx cubic = (Flex. z ^ 3) + 2 * (Flex.z) + 7; // creates z^3 + 2z + 7
 PolyEx twoDim = Flex.x + Flex.y / 2;             // creates x + 0.5y
-PolyEx single = Flex.t;                          // creates t
+PolyEx single = Flex.t + Flex.t;                 // creates 2t
 ```
+Polynomials handle combining like terms and ordering expressions so no worries there! 
 
-Now that we know how to compose expressions, we can talk about evaluating them.
+Sorry to burst your bubble, but for the most part, all you can do with polynomials is operations with other expressions. That said, now that we know how to compose expressions, we can talk about evaluating them.
 
 ## Functions
 
-I told you Whiteboard was easy! We can also put Whiteboard expressions into [Functions] directly:
+I told you Whiteboard was easy! We can put Whiteboard expressions into [Functions] directly:
 
 ```
 Function f = (Flex.x ^ 2) + (Flex.y ^ 2); // creates f(x, y) = x^2 + y^2. 
