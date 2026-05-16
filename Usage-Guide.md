@@ -30,7 +30,7 @@ Again, the result of these operators is some sort of expression. Here are some e
 PolyEx quadratic = Flex.x ^ 2;                   // creates x^2. (okay to skip parenthesis since it is all alone)
 PolyEx cubic = (Flex. z ^ 3) + 2 * (Flex.z) + 7; // creates z^3 + 2z + 7
 PolyEx twoDim = Flex.x + Flex.y / 2;             // creates x + 0.5y
-MonoEx single = Flex.t;                          // creates t. Not recommended to create monomials directly
+PolyEx single = Flex.t;                          // creates t
 ```
 
 Now that we know how to compose expressions, we can talk about evaluating them.
