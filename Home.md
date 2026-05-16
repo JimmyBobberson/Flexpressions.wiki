@@ -1,8 +1,9 @@
 Welcome to the Flexpressions wiki!
-go to [[Monomials (MonoEx)]] rn
-i am typign stuff
 
-### you gotta see this
-bruh4
+Go to the [[Usage Guide]] to learn how to use Flexpressions!
 
-## ok
+But underneath all that, Flexpressions has 4 core internal components:
+- [[Flex Variables]]
+- [[Monomials (MonoEx)]]
+- [[Polynomials (PolyEx)]]
+- [[Functions]]
