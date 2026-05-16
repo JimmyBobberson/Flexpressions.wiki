@@ -32,7 +32,7 @@ Again, the result of these operators is some sort of expression. Here are some e
 ```
 PolyEx quadratic = Flex.x ^ 2;                   // creates x^2. (okay to skip parenthesis since it is all alone)
 PolyEx cubic = (Flex. z ^ 3) + 2 * Flex.z + 7;   // creates z^3 + 2z + 7
-PolyEx twoDim = Flex.x + Flex.y / 2;             // creates x + 0.5y
+PolyEx twoDim = Flex.x + Flex.y / 2;             // creates x + 0.5y (fractions not supported)
 PolyEx single = Flex.t + Flex.t;                 // creates 2t
 ```
 Polynomials handle combining like terms and ordering expressions so no worries there! 
