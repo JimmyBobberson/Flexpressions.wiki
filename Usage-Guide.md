@@ -71,7 +71,7 @@ Okay, one more thing. All objects (expressions + functions) can be printed (or m
 Console.WriteLine(quadratic);           // "x^2"
 Console.WriteLine(Function.Cubic);      // "f(x) = x^3"      
 Console.WriteLine(Flex.t + Flex.x + 6); // "x + t + 6" (note: sorted)
-Console.WriteLine(g);                   // "y^99" 
+Console.WriteLine(g);                   // "g(x) = y^99" 
 ```
 
 ## End
