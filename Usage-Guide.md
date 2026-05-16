@@ -35,7 +35,7 @@ PolyEx cubic = (Flex. z ^ 3) + 2 * Flex.z + 7;   // creates z^3 + 2z + 7
 PolyEx twoDim = Flex.x + Flex.y / 2;             // creates x + 0.5y (fractions not supported)
 PolyEx single = Flex.t + Flex.t;                 // creates 2t
 ```
-Polynomials handle combining like terms and ordering expressions so no worries there! 
+[[Polynomials (PolyEx)]] handle combining like terms and ordering expressions so no worries there! 
 
 Sorry to burst your bubble, but for the most part, all you can do with polynomials is operations with other expressions. That said, now that we know how to compose expressions, we can talk about evaluating them.
 
