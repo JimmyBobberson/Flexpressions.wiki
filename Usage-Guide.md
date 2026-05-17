@@ -50,7 +50,7 @@ Sorry to burst your bubble, but (for the most part) all you can do with lone pol
 
 ## Functions
 
-### What and How
+### How and What
 
 I told you Whiteboard was easy! We can put Whiteboard expressions into [[Functions]] directly:
 
