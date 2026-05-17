@@ -1,4 +1,4 @@
-Welcome to the Flexpressions wiki!
+Welcome to the Flexpressions wiki
 
 Go to the [[Usage Guide]] to learn how to use Flexpressions!
 
