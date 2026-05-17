@@ -119,8 +119,8 @@ To get the most out of Flexpressions, take a look at the [[Advanced Usage Guide]
 
 Function heinousPoly = ( 13 * ( Flex.x ^ 7 ) * ( Flex.y ^ 4 ) )
 			      - ( 8 * ( Flex.z ^ 5 ) * ( Flex.t ^ 9 ) )
-/*You can*/		+ ( 42 * ( Flex.x ^ 2 ) * Flex.y * ( Flex.z ^ 3 ) * ( Flex.t ^ 2 ) )
-/*really*/		- ( 256 * ( Flex.y ^ 12 ) )
+/*You can*/		  + ( 42 * ( Flex.x ^ 2 ) * Flex.y * ( Flex.z ^ 3 ) * ( Flex.t ^ 2 ) )
+/*really*/		  - ( 256 * ( Flex.y ^ 12 ) )
 /*do whatever.*/	+ ( ( Flex.x ^ 5 ) * ( Flex.t ^ 6 ) )
 					       + 123;
 ```
