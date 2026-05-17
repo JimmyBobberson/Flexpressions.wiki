@@ -66,9 +66,9 @@ Function g = new Function(cubic, "g");    // creates g(z) = z^3 + 2z + 7. constr
 On paper, for a function f(x) = x^2, you would write f(2) = 4. Instead of using parenthesis, Flexpressions are evaluated using the array index operator `[]`. Note that expressions by themselves cannot be evaluated, but [[Functions]] are used to evaluate expressions. Here's how this looks:
 
 ```
-double fResult = f[1,2] // computes f(1, 2), aka 1^2 + 2^2, which is 5. 
+double fResult = f[1,2]; // computes f(1, 2), aka 1^2 + 2^2, which is 5. 
 
-double gResult = g[3]   // computes g(3), aka 3^3 + 2(3) + 7, which is 40.
+double gResult = g[3];   // computes g(3), aka 3^3 + 2(3) + 7, which is 40.
 ```
 
 ### Dynamic Behavior
@@ -80,8 +80,11 @@ Function p = Flex.x + Flex.z;
 
 double fResult = f[2, 1]; // a function of x and y. 
                           // x = 2, y = 1
-double pResult = p[6, 7]; // a function of x and z
+double pResult = p[6, 7]; // a function of x and z.
                           // x = 6, z = 7 (no y value)
+
+double gResult = g[9];    // a function of z.
+                          // z = 9 (no x, y, or t)
 
 // Even though the functions have different variables, you pass them in the same way. Just stick to the fixed ordering (x,y,z,t)! 
 
