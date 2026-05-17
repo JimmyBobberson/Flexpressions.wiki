@@ -6,14 +6,18 @@ This page covers most Flexpressions use cases, but there is also an [[Advanced U
 
 ## Using Whiteboard
 
+# The Basics
+
 It's simple! There are just a few things to keep in mind:
 - All coefficients are doubles
-- All powers/degrees are ints
+- All powers/degrees are ints (up to 255 only)
 - All independent variables are [[Flex Variables]] (e.g., Flex.x, Flex.y)
 
 Here's the high-level summary for [[Flex Variables]]. Normally, on paper, you would just write "x." However, to overcome limitations imposed by the compiler, expressions use "Flex variables" instead. It's just a little bit of boilerplate. Yes, it also means you can only use the 4 independent variables that Flex supports (x, y, z, t). 
 
 Doubles, ints, [[Flex Variables]], and [[Monomial (MonoEx)]] are all considered _terms_. A [[Polynomial (PolyEx)]] is just a series of terms. All of the aforementioned are mathematical _expressions_. None of these rules stray from regular old algebra (besides only allowing ints as powers, but that is a rule for polynomials anyways!). 
+
+# Operators
 
 You can use the following operators to compose expressions with Whiteboard:
 ```
@@ -26,6 +30,8 @@ Two additional operators are more restricted in their usage, but the first one i
 ^, /
 ```
 As stated, all powers are ints, so you can use `^` to take any expression to an int power. A crucial rule for the `^` operator is you must wrap it in parenthesis to overcome the compiler's order of operations! Additionally, the maximum power supported for any one variable is 255. You can also divide any expression by a double with `/`, but not the other way around, and expressions cannot be divided by one another. This would produce rational functions, which are not polynomials. 
+
+# Example Usage
 
 Again, the result of these operators is some sort of expression. Here are some examples:
 
@@ -92,7 +98,7 @@ Console.WriteLine(g);                   // "g(y) = y^99" (note: this used to be 
 
 ## End
 
-Congrats! You now know how to use Whiteboard. 
+Congrats! You now know how to use Whiteboard, write up expressions, and evaluate functions.
 
 To get the most out of Flexpressions, take a look at the [[Advanced Usage Guide]]!
 
