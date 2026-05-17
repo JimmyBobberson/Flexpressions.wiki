@@ -1,3 +1,5 @@
+# Usage Guide
+
 ## Introduction
 
 The main way to use Flexpressions is with Whiteboard: a special, simple syntax for constructing expressions. If Flexpressions was perfect, this guide would feel pointless, as the tool doesn't seek to make new structures but rather adapt structures from standard algebra.
@@ -43,7 +45,7 @@ PolyEx single = Flex.t + Flex.t;                 // creates 2t
 ```
 [[Polynomials (PolyEx)]] handle combining like terms and ordering expressions so no worries there! 
 
-# A Note on Expressions
+### A Note on Expressions
 
 Sorry to burst your bubble, but (for the most part) all you can do with lone polynomials is operations with other expressions. That said, now that we know how to compose expressions, we can talk about evaluating them.
 
