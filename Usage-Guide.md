@@ -115,6 +115,16 @@ Congrats! You now know how to use Whiteboard, write up expressions, and evaluate
 
 To get the most out of Flexpressions, take a look at the [[Advanced Usage Guide]]!
 
+```
+// You can really do whatever.
+Function heinousPoly = ( 13 * ( Flex.x ^ 7 ) * ( Flex.y ^ 4 ) )
+					 - ( 8 * ( Flex.z ^ 5 ) * ( Flex.t ^ 9 ) )
+					 + ( 42 * ( Flex.x ^ 2 ) * Flex.y * ( Flex.z ^ 3 ) * ( Flex.t ^ 2 ) )
+					 - ( 256 * ( Flex.y ^ 12 ) )
+					 + ( ( Flex.x ^ 5 ) * ( Flex.t ^ 6 ) )
+					 + 123456789;
+```
+
 
 
 
