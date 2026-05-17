@@ -50,6 +50,8 @@ Sorry to burst your bubble, but (for the most part) all you can do with lone pol
 
 ## Functions
 
+### What and How
+
 I told you Whiteboard was easy! We can put Whiteboard expressions into [[Functions]] directly:
 
 ```
@@ -68,6 +70,8 @@ double fResult = f[1,2] // computes f(1, 2), aka 1^2 + 2^2, which is 5.
 
 double gResult = g[3]   // computes g(3), aka 3^3 + 2(3) + 7, which is 40.
 ```
+
+### Dynamic Behavior
 
 Functions adapt to the variables they contain. Even though `f` contains _x_ and _y_, and `g` only contains _z_, you are able to evaluate the functions by only taking into account the variables you know the function contains. You must pass inputs in the following fixed order: _x, y, z, t._ Polynomials also sort themselves based on this order.
 
