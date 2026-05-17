@@ -123,7 +123,7 @@ Function heinousPoly = ( 13 * ( Flex.x ^ 7 ) * ( Flex.y ^ 4 ) )
 /*do whatever.*/            + ( ( ( Flex.x ^ 5 ) * ( Flex.t ^ 6 ) ) ^ 2)
 					        + 123;
 ```
-
+_(The above isn't really advanced usage as much as it is absurd usage)_
 
 
 
