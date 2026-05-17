@@ -80,6 +80,7 @@ Function p = Flex.x + Flex.z;
 
 double fResult = f[2, 1]; // a function of x and y. 
                           // x = 2, y = 1
+
 double pResult = p[6, 7]; // a function of x and z.
                           // x = 6, z = 7 (no y value)
 
