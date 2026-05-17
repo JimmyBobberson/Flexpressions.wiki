@@ -11,12 +11,12 @@ This page covers most Flexpressions use cases, but there is also an [[Advanced U
 
 It's simple! There are just a few things to keep in mind:
 - All coefficients are doubles
-- All powers/degrees are ints (up to 255 only)
+- All powers/degrees are ints (0 to 255 only)
 - All independent variables are [[Flex Variables]] (e.g., Flex.x, Flex.y)
 
 Here's the high-level summary for [[Flex Variables]]. Normally, on paper, you would just write "x." However, to overcome limitations imposed by the compiler, expressions use "Flex variables" instead. It's just a little bit of boilerplate. Yes, it also means you can only use the 4 independent variables that Flex supports (x, y, z, t). 
 
-Doubles, ints, [[Flex Variables]], and [[Monomial (MonoEx)]] are all considered _terms_ (really, they are all monomials). A [[Polynomial (PolyEx)]] is just a series of terms. All of the aforementioned are mathematical _expressions_. None of these rules stray from regular old algebra (besides only allowing integer powers, but that is a rule for polynomials anyways!). 
+Doubles, ints, [[Flex Variables]], and [[Monomial (MonoEx)]] are all considered _terms_ (really, they are all monomials). A [[Polynomial (PolyEx)]] is just a series of terms. All of the aforementioned are mathematical _expressions_. None of these rules stray from regular old algebra (besides only allowing positive integer powers, but that is a rule for polynomials anyways!). 
 
 ### Operators
 
