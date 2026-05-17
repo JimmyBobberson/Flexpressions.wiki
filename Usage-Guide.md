@@ -30,7 +30,9 @@ Two additional operators are more restricted in their usage, but the first one i
 ```
 ^, /
 ```
-As stated, all powers are ints, so you can use `^` to take any expression to an int power. A crucial rule for the `^` operator is you must wrap it in parenthesis to overcome the compiler's order of operations! Additionally, the maximum power supported for any one variable is 255. You can also divide any expression by a double with `/`, but not the other way around, and expressions cannot be divided by one another. This would produce rational functions, which are not polynomials. 
+As stated, all powers are ints, so you can use `^` to take any expression to an int power. A crucial rule for the `^` operator is you must wrap it in parenthesis to overcome the compiler's order of operations! 
+
+You can also divide any expression by a double with `/`, but not the other way around, and expressions cannot be divided by one another. This would produce rational functions, which are not polynomials. 
 
 ### Example Usage
 
