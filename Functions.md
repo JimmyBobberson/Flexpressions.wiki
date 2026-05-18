@@ -79,7 +79,8 @@ When calling the array index operator to evaluate a function, consider the follo
 
 ## Methods
 
-| Method | Returns |
-| :--- |:--- |
-| bool HasVariable(Flex variable) | `true` if the variable is present in this function, `false` otherwise |
+| Method | Return Type | Returns |
+| :--- | :--- |:--- |
+| `ExpressOutput(params double[] inputs)` | `string` | A string representing the function equation at a specific point |
+| `ContainsVariable(Flex variable)` | `bool` | `true` if the variable is present in this function, `false` otherwise |
 
