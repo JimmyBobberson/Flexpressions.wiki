@@ -7,7 +7,7 @@
 - Moderately slow scans required for operations involving polynomials. Some are unavoidable
 - The above two bullets + most operations in Whiteboard are done between polynomials
 
-As far as I know, many of these issues would require complex tree structures or state machines to truly overcome. I'm not intending on going that far with this project.
+As far as I know, many of these issues would require complex tree structures or state machines to truly overcome. I'm not intending on going that far with this project. It's also a bit beyond my depth.
 
 # Tests
 
