@@ -7,7 +7,7 @@
 - List scans required for all operations involving polynomials. Some are unavoidable
 - The above two bullets + most operations in Whiteboard are done between polynomials
 
-As far as I know, these issues would require complex tree structures or state machines to truly overcome. I'm not intending on going that far with this project. It's also a bit out of my depth.
+As far as I know, these issues would require complex tree structures or state machines to truly overcome. I'm not intending on going that far with this project. It's also a bit out of my depth. The main goal is to optimize Whiteboard.
 
 ### Strengths
 
