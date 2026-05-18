@@ -32,13 +32,13 @@ The Function class also provides static access to some common functions:
 
 | Static Member/Method | Return Type | Description / Math Equivalent |
 | :--- | :--- | :--- |
-| `Zero` | `Function` | A constant function yielding `0`. |
+| `Zero` | `Function` | The constant function yielding `0`. |
 | `Linear` | `Function` | A standard 1D linear function ($f(x) = x$). |
 | `Quadratic` | `Function` | A standard 1D quadratic function ($f(x) = x^2$). |
 | `Cubic` | `Function` | A standard 1D cubic function ($f(x) = x^3$). |
 | `Linear2D` | `Function` | A 2D plane function ($f(x, y) = x + y$). |
 | `Linear3D` | `Function` | A 3D space function ($f(x, y, z) = x + y + z$). |
-| `ConstantFunctionFor(double num)` | `Function` | Creates a constant function yielding `num`. |
+| `ConstantFunctionFor(double num)` | `Function` | Creates a constant function equal to `num`. |
 
 ## Parameters
 
