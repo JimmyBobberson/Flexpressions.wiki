@@ -1,5 +1,3 @@
-# Runtime Battery Output
-
 Below are the results of a custom stress test for various operations.
 
 ### Specs and Details
