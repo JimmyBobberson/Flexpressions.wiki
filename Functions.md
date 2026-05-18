@@ -4,7 +4,7 @@
 public class Function
 ```
 
-A `Function` holds a [[Polynomial (PolyEx)]] and can evaluate it at different points. `Function`s can also be differentiated and converted to strings.
+A `Function` holds a [[Polynomial (PolyEx)]] and can evaluate it at different points. `Functions` can also be differentiated and converted to strings.
 
 # Manual
 
@@ -61,6 +61,27 @@ The Function class provides static access to some common functions. All of the f
 | `Linear3D` | A 3D space function ($f(x, y, z) = x + y + z$). |
 | `ConstantFunctionFor(double num)` | Creates a constant function equal to `num`. |
 
+### A Note On Variables
+
+`Functions` have fallback behavior for when their associated polynomial has no variables.
+
+Case 1: The function was constructed with a constant polynomial expression. In this case, the function will recognize itself as being dependent on some default variable 
+
+```
+Function horizontal = 2;
+
+Console.WriteLine(horizontal); // prints "f(x) = 2"
+```
+
+Case 2: The function's Expression parameter (see below) is used to change the function's associated polynomial to a constant expression. In this case, the function will recognize itself as being dependent on the variables it used last. 
+
+```
+Function radius = (Flex.x ^ 2) + (Flex.y ^ 2);
+radius.Expression = 3;
+
+Console.WriteLine(radius); // prints "f(x, y) = 3"
+```
+
 ## Parameters
 
 ### Basic Parameters
@@ -107,9 +128,9 @@ When calling the array index operator to evaluate a function, consider the follo
 
 | Method | Return Type | Returns | 
 | :--- | :--- |:--- |
-| `Derivative(Flex changeInVariable)` | `Function` | The derivative or partial derivative `Function` of this function with respect to `changeInVariable` |
+| `Derivative(Flex changeInVariable)` | `Function` | The derivative or partial derivative function of this `Function` with respect to `changeInVariable` |
 | `Derivative(int order, Flex changeInVariable)` | `Function` | The higher-order derivative or partial derivative of this `Function` with respect to `changeInVariable` |
-| `Gradient()` | `Function[]` | An array of `Function`s where each element is a derivative of this `Function` with respect to one of the variables it contains, following standard variable ordering |
+| `Gradient()` | `Function[]` | An array of `Functions` where each element is a derivative of this `Function` with respect to one of the variables it contains, following standard variable ordering |
 
 ### String Methods
 
@@ -132,3 +153,8 @@ _Note: For ExpressOutput, pass inputs as described for the array index operator 
 | `Flex` | `Function` | Implicit | Creates a new `Function` using the `Flex` as a `MonoEx`|
 
 # Implementation Stuff
+
+`Functions` use the common "exponentiation by squaring" algorithm to take something to the power of `n` in `log(n)` time.
+
+The default name for functions is `f` and the default variable is `"x"` or `Flex.x`. 
+
