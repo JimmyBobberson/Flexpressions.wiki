@@ -80,7 +80,7 @@ The Function class provides static access to some common functions. All of the f
 | From | To | Implicit/Explicit | Notes |
 | :--- | :--- |:--- | :--- |
 | `PolyEx` | `Function` | Implicit | Creates a new `Function` using the `PolyEx`|
-| `MonoEx` | `Function` | Implicit | Creates a new `Function` using the `MonoEx`|
+| `MonoEx` | `Function` | Implicit | Creates a new `Function` using the `MonoEx` as a `PolyEx`|
 | `double` | `Function` | Implicit | Creates a new `Function` using the `double` as a `MonoEx`|
 | `Flex` | `Function` | Implicit | Creates a new `Function` using the `Flex` as a `MonoEx`|
 
