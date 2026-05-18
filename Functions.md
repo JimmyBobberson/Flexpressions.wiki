@@ -65,7 +65,7 @@ The Function class provides static access to some common functions. All of the f
 
 `Functions` have fallback behavior for when their associated polynomial has no variables.
 
-Case 1: The function was constructed with a constant polynomial expression. In this case, the function will recognize itself as being dependent on some default variable 
+Case 1: The function was constructed with a constant polynomial expression. In this case, the function will recognize itself as being dependent on some default variable.
 
 ```
 Function horizontal = 2;
