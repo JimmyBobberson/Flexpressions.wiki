@@ -2,6 +2,8 @@
 
 Below are the results of a custom stress test for various operations.
 
+### Specs and Details
+
 Intel Core Ultra 9 185H, Windows 11.
 Run without debugging, .NET 10.
 
