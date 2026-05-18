@@ -101,8 +101,15 @@ When calling the array index operator to evaluate a function, consider the follo
 | `ToString()` | `string` | A string representing the function equation `"f(x) = x^2"` |
 | `ExpressOutput(params double[] inputs)` | `string` | A `string` representing the function equation at a specific point |
 
-Note: For ExpressOutput, pass inputs as described for the array index operator `[]` (used for evaluating a function) 
+_Note: For ExpressOutput, pass inputs as described for the array index operator `[]` (used for evaluating a function) _
 
 ## Operators
 
 ### Casts
+
+| From | To | Implicit/Explicit | Notes |
+| :--- | :--- |:--- | :--- |
+| `PolyEx` | `Function` | Implicit | Creates a new `Function` using the `PolyEx`|
+| `MonoEx` | `Function` | Implicit | Creates a new `Function` using the `MonoEx`|
+| `double` | `Function` | Implicit | Creates a new `Function` using the `double` as a `MonoEx`|
+| `Flex` | `Function` | Implicit | Creates a new `Function` using the `Flex` as a `MonoEx`|
