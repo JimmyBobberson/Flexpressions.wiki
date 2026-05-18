@@ -4,7 +4,7 @@
 
 - Whiteboard uses immutable behavior and creates many intermittent objects. 
 - Polynomials hold heap data and trigger plenty of GCs
-- Moderately slow scans required for operations involving polynomials. Some are unavoidable
+- List scans required for all operations involving polynomials. Some are unavoidable
 - The above two bullets + most operations in Whiteboard are done between polynomials
 
 As far as I know, many of these issues would require complex tree structures or state machines to truly overcome. I'm not intending on going that far with this project. It's also a bit out of my depth.
