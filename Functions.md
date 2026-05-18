@@ -92,8 +92,8 @@ Note: For ExpressOutput, pass inputs as described for the array index operator `
 
 | Method | Return Type | Returns | 
 | :--- | :--- |:--- |
-| `Derivative(Flex changeInVariable)` | `Function` | The derivative or partial derivative of this function with respect to changeInVariable |
-| `Derivative(int order, Flex changeInVariable)` | `Function` | The higher-order derivative or partial derivative of this function with respect to changeInVariable |
+| `Derivative(Flex changeInVariable)` | `Function` | The derivative or partial derivative of this function with respect to `changeInVariable` |
+| `Derivative(int order, Flex changeInVariable)` | `Function` | The higher-order derivative or partial derivative of this function with respect to `changeInVariable` |
 | `Gradient()` | `Function[]` | An array of functions where each function is a derivative of this function with respect to one of the variable it contains, following standard variable ordering |
 
 ## Operators
