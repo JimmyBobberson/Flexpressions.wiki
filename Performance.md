@@ -17,7 +17,7 @@ As far as I know, these issues would require complex tree structures or state ma
 - `String` operations utilize `StringBuilders`
 - Various micro-optimizations
 
-# Tests
+# Test Battery
 
 Below are the results of a custom stress test for various operations.
 
