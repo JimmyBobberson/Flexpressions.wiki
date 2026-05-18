@@ -11,10 +11,10 @@ As far as I know, many of these issues would require complex tree structures or 
 
 ### Strengths
 
-- Monomials, the building blocks of Flexpressions, are pure, 0-GC readonly structs that can be compared and copied by value. They are able to cache their auxiliary data and never have to recalculate it postconstruction. 
+- Monomials, the building blocks of Flexpressions, are pure, 0-GC `readonly structs` that can be compared and copied by value. They are able to cache their auxiliary data and never have to recalculate it postconstruction. 
 - Temporary object copies are avoided where possible
 - Powers (of inputs when evaluating functions, or of expressions) use exponentiation by squaring
-- String operations utilize StringBuilders
+- `String` operations utilize `StringBuilders`
 - Various micro-optimizations
 
 # Tests
