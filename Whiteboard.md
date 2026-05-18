@@ -20,7 +20,7 @@ PolyEx polynomial = 4 * (Flex.x ^ 3) + 9 * (Flex.x ^ 2) + 2 * Flex.x + 1; // 4x^
 
 Here's exactly what happens:
 
-1. The runtime processes the right-hand side by order of operations, so parenthesis first. Within the parenthesis, MonoEx objects are created, specifically `x^3` and `x^2`. 
+1. The runtime processes the right-hand side by order of operations, so parentheses first. Within the parentheses, MonoEx objects are created, specifically `x^3` and `x^2`. 
 
 - _Note: The `^` operator in programming is traditionally the binary `XOR` operator, which has very low priority in the order of operations. That is why things to a power must always be wrapped in parenthesis in Whiteboard._
 
