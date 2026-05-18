@@ -70,7 +70,7 @@ double this[params double[] inputs]
 Function cube = Flex.z ^ 3;
 Function plane = Function.Linear2D; 
 
-double outputSum = cube[2] + plane [1,2];
+double outputSum = cube[2] + plane[1,2];
 ```
 
 When calling the array index operator to evaluate a function, consider the following:
