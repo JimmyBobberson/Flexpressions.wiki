@@ -61,20 +61,6 @@ The Function class provides static access to some common functions. All of the f
 | `Linear3D` | A 3D space function ($f(x, y, z) = x + y + z$). |
 | `ConstantFunctionFor(double num)` | Creates a constant function equal to `num`. |
 
-### A Note On Variables
-
-`Functions` have fallback behavior for when their associated polynomial has no variables.
-
-Case 1: The function was constructed with a constant polynomial expression. In this case, the function will recognize itself as being dependent on some default variable.
-
-```
-Function horizontal = 2;
-
-Console.WriteLine(horizontal); // prints "f(x) = 2"
-```
-
-Case 2: The function's Expression parameter (see below) is used to change the function's associated polynomial to a constant expression. In this case, the function will recognize itself as being dependent on the variables it used last. 
-
 ```
 Function radius = (Flex.x ^ 2) + (Flex.y ^ 2);
 radius.Expression = 3;
@@ -153,6 +139,22 @@ _Note: For ExpressOutput, pass inputs as described for the array index operator 
 | `Flex` | `Function` | Implicit | Creates a new `Function` using the `Flex` as a `MonoEx`|
 
 # Implementation Stuff
+
+### A Note On Variables
+
+`Functions` have fallback behavior for when their associated polynomial has no variables.
+
+Case 1: The function was constructed with a constant polynomial expression. In this case, the function will recognize itself as being dependent on some default variable.
+
+```
+Function horizontal = 2;
+
+Console.WriteLine(horizontal); // prints "f(x) = 2"
+```
+
+Case 2: The function's Expression parameter is used to change the function's associated polynomial to a constant expression. In this case, the function will recognize itself as being dependent on the variables it used last. 
+
+### Misc
 
 `Functions` use the common "exponentiation by squaring" algorithm to take something to the power of `n` in `log(n)` time.
 
