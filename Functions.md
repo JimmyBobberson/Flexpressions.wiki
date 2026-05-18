@@ -17,7 +17,7 @@ double input = 16;
 
 Console.WriteLine(myFunction[input]);                          // f(16)
 
-myFunction.Expression = Flex.t ^ 5;                            // f(t) = t^5
+myFunction.Expression = Flex.t ^ 5 + Flex.y;                   // f(y, t) = y + t^5 (matches fixed order of variables)
 Function myDerivative = myFunction.Derivative(Flex.t);         // f'(t) = 5t^4
 
 Console.WriteLine(myDerivative[input]);                        // f'(16)
@@ -120,8 +120,8 @@ When calling the array index operator to evaluate a function, consider the follo
 
 | Method | Return Type | Returns | 
 | :--- | :--- |:--- |
-| `Derivative(Flex changeInVariable)` | `Function` | A new `Function` which is the derivative or partial derivative function of this `Function` with respect to `changeInVariable` |
-| `Derivative(int order, Flex changeInVariable)` | `Function` | A new `Function` which is the higher-order derivative or partial derivative of this `Function` with respect to `changeInVariable` |
+| `Differentiate([Flex changeInVariable], [int order])` | `Function` | this `Function` as the higher-order derivative or partial derivative of itself prior to the function call, with respect to `changeInVariable` (mutates this). Omitting `order` uses 1, and omitting `changeInVariable` uses the first variable present in the function based on sorted order (convenient for single variable functions) |
+| `Derivative([Flex changeInVariable], [int order])` | `Function` | A new `Function` which is the higher-order derivative or partial derivative of this `Function` with respect to `changeInVariable`. Omitting `order` uses 1, and omitting `changeInVariable` uses the first variable present in the function based on sorted order (convenient for single variable functions) |
 | `Gradient()` | `Function[]` | An array of `Functions` where each element is a derivative of this `Function` with respect to one of the variables it contains, following standard variable ordering |
 
 ### String Methods
