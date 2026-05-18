@@ -79,3 +79,6 @@ When calling the array index operator to evaluate a function, consider the follo
 
 ## Methods
 
+| Method | Return |
+| bool HasVariable(Flex variable) | `true` if the variable is present in this function, `false` otherwise |
+
