@@ -10,6 +10,22 @@ A `Function` holds a [[Polynomial (PolyEx)]] and can evaluate it at different po
 
 ## Quickstart
 
+Create Functions using Whiteboard and evaluate them with the array index operator `[]`. 
+
+```
+Function myFunction = 6 * (Flex.x ^ 3) + 2 * (Flex.x ^ 2) + 7; // f(x) = 6x^3 + 2x^2 + 7
+double input = 16;
+
+myFunction.Expression = Flex.t ^ 5; // f(t) = t^5
+
+Console.WriteLine(myFunction[input]); 
+
+Function myDerivative = myFunction.Derivative(Flex.t); // f'(t) = 5t^4
+
+Console.WriteLine(myDerivative[input]);
+
+```
+
 ## Construction
 
 ### Creating Functions
