@@ -24,7 +24,7 @@ Here's exactly what happens:
 
 - _Note: The `^` operator in programming is traditionally the binary `XOR` operator, which has very low priority in the order of operations. As such, things to a power must always be wrapped in parenthesis in Whiteboard._
 
-2. Order of operations continues. Multiplication comes first, and we end up multiplying various MonoEx objects with some doubles, producing `4x^3` and `9x^2`. Additionally, we multiply a double with a lone Flex variable, producing `2x`.
+2. Order of operations continues. Multiplication comes first, and we end up multiplying various MonoEx objects with some doubles, producing new monomials `4x^3` and `9x^2`. Additionally, we multiply a double with a lone Flex variable, producing a new monomial `2x`.
 
 3. We now have a bunch of terms being added together, so go left to right. The first two monomials are added, producing the polynomial `4x^3 + 9x^2`. 
 
