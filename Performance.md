@@ -1,6 +1,6 @@
 # Analysis
 
-# Known Bottlenecks
+### Known Bottlenecks
 
 - Whiteboard uses immutable behavior and creates many intermittent objects
 - Moderately slow scans required for operations involving polynomials. Some are unavoidable
