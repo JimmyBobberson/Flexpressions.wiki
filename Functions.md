@@ -120,8 +120,8 @@ When calling the array index operator to evaluate a function, consider the follo
 
 | Method | Return Type | Returns | 
 | :--- | :--- |:--- |
-| `Derivative(Flex changeInVariable)` | `Function` | The derivative or partial derivative function of this `Function` with respect to `changeInVariable` |
-| `Derivative(int order, Flex changeInVariable)` | `Function` | The higher-order derivative or partial derivative of this `Function` with respect to `changeInVariable` |
+| `Derivative(Flex changeInVariable)` | `Function` | A new `Function` which is the derivative or partial derivative function of this `Function` with respect to `changeInVariable` |
+| `Derivative(int order, Flex changeInVariable)` | `Function` | A new `Function` which is the higher-order derivative or partial derivative of this `Function` with respect to `changeInVariable` |
 | `Gradient()` | `Function[]` | An array of `Functions` where each element is a derivative of this `Function` with respect to one of the variables it contains, following standard variable ordering |
 
 ### String Methods
