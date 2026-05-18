@@ -15,7 +15,7 @@ _(some may say typecasts are a kind of operator, which then means Whiteboard jus
 Take the following code snippet:
 
 ```
-PolyEx polynomial = 4 * (Flex.x ^ 3) + 9 * (Flex.x ^ 2) + 2 * Flex.x + 1; // 4x^3 + 9x^2 + x + 1
+PolyEx polynomial = 4 * (Flex.x ^ 3) + 9 * (Flex.x ^ 2) + 2 * Flex.x + 1; // 4x^3 + 9x^2 + 2x + 1
 ```
 
 Here's exactly what happens:
