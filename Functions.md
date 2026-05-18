@@ -4,7 +4,7 @@
 public class Function
 ```
 
-A `Function` holds a [[Polynomial (PolyEx)]] and can evaluate it at different points. `Functions` can also be differentiated and, seperately, represented as `strings`.
+A `Function` holds a [[Polynomial (PolyEx)]] and can evaluate it at different points. `Functions` can also be differentiated and, separately, represented as `strings`.
 # Manual
 
 ## Quickstart
