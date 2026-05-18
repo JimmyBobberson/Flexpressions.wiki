@@ -3,7 +3,9 @@
 Below are the results of a custom stress test for various operations.
 
 Intel Core Ultra 9 185H, Windows 11.
-Run without debugging, .NET 10
+Run without debugging, .NET 10.
+
+Results as of 5/17/2026. These aren't carefully selected; I just ran it once and took the results.
 
 ````
 Whiteboard Allocation          | 100,000 ops | Total: 220  ms | Per Op: 2200.00 ns
