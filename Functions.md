@@ -135,7 +135,7 @@ _Note: For ExpressOutput, pass inputs as described for the array index operator 
 
 ### A Note On Variables
 
-`Functions` have fallback behavior for when their associated polynomial has no variables.
+`Functions` have fallback behavior for when their associated polynomial has no independent variables.
 
 Case 1: The function was constructed with a constant polynomial expression. In this case, the function will recognize itself as being dependent on some default variable.
 
