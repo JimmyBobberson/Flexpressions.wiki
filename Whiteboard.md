@@ -2,7 +2,7 @@
 
 Whiteboard is the embedded domain-specific language implemented within Flexpressions. It is intended to make math in C# look as close to math on a whiteboard as possible.
 
-## Well, what is it?
+## Well, what actually is it?
 
 Strip away the jargon, and Whiteboard actually isn't anything too special. The system is made possible by two things:
 - Implicit typecasts
