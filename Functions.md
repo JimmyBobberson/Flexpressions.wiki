@@ -1,3 +1,5 @@
+# Manual
+
 ## Overview
 
 ```
@@ -113,3 +115,5 @@ _Note: For ExpressOutput, pass inputs as described for the array index operator 
 | `MonoEx` | `Function` | Implicit | Creates a new `Function` using the `MonoEx`|
 | `double` | `Function` | Implicit | Creates a new `Function` using the `double` as a `MonoEx`|
 | `Flex` | `Function` | Implicit | Creates a new `Function` using the `Flex` as a `MonoEx`|
+
+# Implementation Stuff
