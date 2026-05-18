@@ -7,6 +7,8 @@ Run without debugging, .NET 10.
 
 Output as of 5/17/2026. These aren't carefully selected; I just ran it once and took the results.
 
+### Runtime
+
 ````
 Whiteboard Allocation          | 100,000 ops | Total: 220  ms | Per Op: 2200.00 ns
 Mutable Builder Allocation     | 100,000 ops | Total: 54   ms | Per Op: 540.00 ns
@@ -16,14 +18,24 @@ Gradient Vector                | 100,000 ops | Total: 122  ms | Per Op: 1220.00 
 Equality Check (==)            | 100,000 ops | Total: 136  ms | Per Op: 1360.00 ns
 ````
 
-# Runtime Battery
+### Memory
+
+````
+Whiteboard Allocation          | 10,000 ops | Per Op: 1288.00 Bytes
+Mutable Builder Allocation     | 10,000 ops | Per Op: 672.00 Bytes
+Evaluation f[x,y,z]            | 10,000 ops | Per Op: 384.00 Bytes
+Partial Derivative (df/dx)     | 10,000 ops | Per Op: 464.00 Bytes
+Gradient Vector                | 10,000 ops | Per Op: 1960.00 Bytes
+````
+
+# Battery Code
 
 _AI-generated_
 ````
 using System;
 using System.Diagnostics;
 
-namespace Flexpressions.Test;
+namespace Flexpressions.Tests;
 
 /// <summary>
 /// AI-generated runtime test
@@ -110,6 +122,85 @@ public static class RuntimeBattery {
 		Function df = f.Derivative(Flex.x);
 		Function[] g = f.Gradient();
 		bool eq = f.Expression == df.Expression;
+	}
+}
+
+public static class MemoryBattery {
+
+	public static void Run() {
+		Console.WriteLine("\n=== Flexpressions Memory Battery ===");
+		Console.WriteLine("Warming up memory profiler...");
+		WarmUp();
+		Console.WriteLine("Warmup complete. Measuring heap allocations...\n");
+
+		// We use fewer iterations here because memory is deterministic, 
+		// unlike CPU speed which fluctuates. 10,000 is plenty.
+		int iterations = 10_000;
+
+		// 1. Instantiation (Whiteboard API)
+		RunBenchmark("Whiteboard Allocation", () => {
+			Function f = ( Flex.x ^ 5 ) + 3 * ( Flex.y ^ 2 ) * Flex.x - 7 * Flex.z + 12;
+		}, iterations);
+
+		// 2. Instantiation (Mutable Builder API)
+		RunBenchmark("Mutable Builder Allocation", () => {
+			PolyEx p = new PolyEx();
+			p.Add(new MonoEx(1, Flex.x, 5));
+			p.Add(new MonoEx(3, [Flex.y, Flex.x], 2, 1));
+			p.Subtract(new MonoEx(7, Flex.z, 1));
+			p.Add(new MonoEx(12));
+			Function f = new Function(p);
+		}, iterations);
+
+		// 3. Evaluation
+		Function evalFunc = ( Flex.x ^ 3 ) * ( Flex.y ^ 2 ) - 4 * Flex.x * Flex.z + 10;
+		RunBenchmark("Evaluation f[x,y,z]", () => {
+			double result = evalFunc[1.5, 2.0, 3.5];
+		}, iterations);
+
+		// 4. Calculus (Derivative)
+		Function calcFunc = 5 * ( Flex.x ^ 4 ) * ( Flex.y ^ 3 ) - 2 * ( Flex.z ^ 5 );
+		RunBenchmark("Partial Derivative (df/dx)", () => {
+			Function df = calcFunc.Derivative(Flex.x);
+		}, iterations);
+
+		// 5. Calculus (Gradient Vector)
+		Function gradFunc = ( Flex.x ^ 2 ) + 3 * Flex.x * Flex.y - ( Flex.y ^ 3 ) + ( Flex.z ^ 2 ) * Flex.t;
+		RunBenchmark("Gradient Vector", () => {
+			Function[] grad = gradFunc.Gradient();
+		}, iterations);
+	}
+
+	private static void RunBenchmark(string name, Action test, int iterations) {
+		// Run once to ensure any static constructors or JIT caching is handled
+		test();
+
+		// Force a total GC cleanup so we have a completely clean slate
+		GC.Collect();
+		GC.WaitForPendingFinalizers();
+		GC.Collect();
+
+		// Weigh the thread's memory BEFORE the test
+		long startBytes = GC.GetAllocatedBytesForCurrentThread();
+
+		for (int i = 0; i < iterations; i++) {
+			test();
+		}
+
+		// Weigh the thread's memory AFTER the test
+		long endBytes = GC.GetAllocatedBytesForCurrentThread();
+
+		long totalAllocated = endBytes - startBytes;
+		double bytesPerOp = (double)totalAllocated / iterations;
+
+		Console.WriteLine($"{name,-30} | {iterations:N0} ops | Per Op: {bytesPerOp:F2} Bytes");
+	}
+
+	private static void WarmUp() {
+		Function f = ( Flex.x ^ 2 ) + Flex.y;
+		double val = f[2, 3];
+		Function df = f.Derivative(Flex.x);
+		Function[] g = f.Gradient();
 	}
 }
 ````
