@@ -22,7 +22,7 @@ Here's exactly what happens:
 
 1. The runtime processes the right-hand side by order of operations, so parenthesis first. Within the parenthesis, MonoEx objects are created, specifically `x^3` and `x^2`. 
 
-_Note: The `^` operator in programming is traditionally the binary `XOR` operator, which has very low priority in the order of operations. That is why things to a power must always be wrapped in parenthesis in Whiteboard._
+- _Note: The `^` operator in programming is traditionally the binary `XOR` operator, which has very low priority in the order of operations. That is why things to a power must always be wrapped in parenthesis in Whiteboard._
 
 2. Order of operations continues. Multiplication comes first, and we end up multiplying various MonoEx objects with some doubles, producing `4x^3` and `9x^2`. Additionally, we multiply a double with a lone Flex variable, producing `2x`.
 
