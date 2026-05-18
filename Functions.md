@@ -46,5 +46,5 @@ The Function class provides static access to some common functions. All of the f
 
 ## Parameters
 
-## Functions
+## Methods
 
