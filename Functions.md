@@ -1,12 +1,12 @@
-# Manual
-
-## Overview
+# Overview
 
 ```
 public class Function
 ```
 
 A `Function` holds a [[Polynomial (PolyEx)]] and can evaluate it at different points. `Function`s can also be differentiated and converted to strings.
+
+# Manual
 
 ## Quickstart
 
