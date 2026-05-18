@@ -4,7 +4,7 @@ Whiteboard is the embedded domain-specific language implemented within Flexpress
 
 ## Well, what is it?
 
-Strip away the jargon, and Whiteboard actually isn't anything two special. Whiteboard is made possible by two things:
+Strip away the jargon, and Whiteboard actually isn't anything too special. Whiteboard is made possible by two things:
 - Implicit typecasts
 - Custom operators
 
