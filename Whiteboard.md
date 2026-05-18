@@ -1,6 +1,6 @@
 ## Overview
 
-Whiteboard is the eDSL implemented within Flexpressions. It is intended to make math in C# look as close to math on a whiteboard as possible.
+Whiteboard is the embedded domain-specific language implemented within Flexpressions. It is intended to make math in C# look as close to math on a whiteboard as possible.
 
 ## Well, what is it?
 
