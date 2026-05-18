@@ -1,6 +1,6 @@
 # Runtime Battery Output
 
-Intel Core Ultra 9 185H, Windows 11
+Intel Core Ultra 9 185H, Windows 11.
 Run without debugging, .NET 10
 
 ````
