@@ -61,13 +61,6 @@ The Function class provides static access to some common functions. All of the f
 | `Linear3D` | A 3D space function ($f(x, y, z) = x + y + z$). |
 | `ConstantFunctionFor(double num)` | Creates a constant function equal to `num`. |
 
-```
-Function radius = (Flex.x ^ 2) + (Flex.y ^ 2);
-radius.Expression = 3;
-
-Console.WriteLine(radius); // prints "f(x, y) = 3"
-```
-
 ## Parameters
 
 ### Basic Parameters
@@ -153,6 +146,15 @@ Console.WriteLine(horizontal); // prints "f(x) = 2"
 ```
 
 Case 2: The function's Expression parameter is used to change the function's associated polynomial to a constant expression. In this case, the function will recognize itself as being dependent on the variables it used last. 
+
+
+```
+Function radius = (Flex.x ^ 2) + (Flex.y ^ 2);
+radius.Expression = 3;
+
+Console.WriteLine(radius); // prints "f(x, y) = 3"
+```
+
 
 ### Misc
 
