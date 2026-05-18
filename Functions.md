@@ -75,15 +75,6 @@ The Function class provides static access to some common functions. All of the f
 
 ## Operators
 
-### Casts
-
-| From | To | Implicit/Explicit | Notes |
-| :--- | :--- |:--- | :--- |
-| `PolyEx` | `Function` | Implicit | Creates a new `Function` using the `PolyEx`|
-| `MonoEx` | `Function` | Implicit | Creates a new `Function` using the `MonoEx` as a `PolyEx`|
-| `double` | `Function` | Implicit | Creates a new `Function` using the `double` as a `MonoEx`|
-| `Flex` | `Function` | Implicit | Creates a new `Function` using the `Flex` as a `MonoEx`|
-
 ### Function Evaluation
 
 Functions are evaluated using the array index operator `[]`:
@@ -106,6 +97,15 @@ double outputSum = cube[2] + plane[1,2];
 When calling the array index operator to evaluate a function, consider the following:
 - Which variables are present in my function?
 - What is the ordering of variables? (note: it never changes!) 
+
+### Casts
+
+| From | To | Implicit/Explicit | Notes |
+| :--- | :--- |:--- | :--- |
+| `PolyEx` | `Function` | Implicit | Creates a new `Function` using the `PolyEx`|
+| `MonoEx` | `Function` | Implicit | Creates a new `Function` using the `MonoEx` as a `PolyEx`|
+| `double` | `Function` | Implicit | Creates a new `Function` using the `double` as a `MonoEx`|
+| `Flex` | `Function` | Implicit | Creates a new `Function` using the `Flex` as a `MonoEx`|
 
 
 ## Methods
