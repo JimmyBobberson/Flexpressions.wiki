@@ -10,6 +10,8 @@ A function holds a [[Polynomial (PolyEx)]] and can evaluate it at different poin
 
 ## Construction
 
+# Creating Functions
+
 You can construct Function objects with Whiteboard:
 
 ```
@@ -28,7 +30,9 @@ Function(Function other)
 
 All constructors ultimately initialize the object with a [[Polynomial (PolyEx)]]. Constructors that do not pass a functionName will use a default name (f). The same applies for composition with Whiteboard. The copy constructor copies the name from the source Function.
 
-The Function class also provides static access to some common functions. All of the following return a Function.
+# Static Construction
+
+The Function class provides static access to some common functions. All of the following return a Function.
 
 | Static Member/Method | Description / Math Equivalent |
 | :--- |:--- |
