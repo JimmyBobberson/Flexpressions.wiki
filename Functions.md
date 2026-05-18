@@ -64,7 +64,7 @@ double this[params double[] inputs]
 
 `inputs` accepts a variable number of inputs. If the number of inputs does not match `NumVars`, an `ArgumentException` will be thrown. 
 
-`inputs` takes inputs in the order of variables defined by [[Flex Variables]], omitting the variables not present in the function. The idea is to input variables just as you would write it on a whiteboard. If you have a function $f(z) = z^3$, you only need to pass in the value for z, and must neglect all other variables, since the function only depends on z. Likewise, if you have a function $f(x, y) = x + y$, you only need to pass in x and y, and can pretend any other variables don't exist.
+`inputs` takes inputs in the order of variables defined by [[Flex Variables]], omitting the variables not present in the function. The idea is to input variables just as you would write it on a whiteboard. If you have a function $f(z) = z^3$, you only need to pass in the value for z, and must neglect all other variables, since the function only depends on z. Likewise, if you have a function $f(x, y) = x + y$, you only need to pass in x and y, and should pretend no other variables exist.
 
 ```
 Function cube = Flex.z ^ 3;
