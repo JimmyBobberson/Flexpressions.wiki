@@ -46,11 +46,36 @@ The Function class provides static access to some common functions. All of the f
 
 ## Parameters
 
-| Parameter | type | get | set |
+### Basic Parameters
+
+| Parameter | Type | get | set |
 | :--- |:---|:--- |:--- |
 | Expression | `PolyEx` | Access the [[Polynomial (PolyEx)]]associated with `this`. | Set the polynomial associated with `this`. |
 | NumVars | `int` | Access the number of variables `this` function is dependent on. | n/a |
 | Name | `string` | Access the name associated with `this`. | Set the name associated with `this`. |
+
+### Function Evaluation
+
+Functions are evaluated using the array index operator `[]`:
+
+```
+double this[params double[] inputs]
+```
+
+`inputs` accepts a variable number of inputs. If the number of inputs does not match `NumVars`, an `ArgumentException` will be thrown. 
+
+`inputs` takes inputs in the order of variables defined by [[Flex Variables]], omitting the variables not present in the function. The idea is to input variables just as you would write it on a whiteboard.
+
+```
+Function cube = Flex.z ^ 3;
+Function plane = Function.Linear2D; 
+
+double outputSum = cube[2] + plane [1,2];
+```
+
+When calling the array index operator to evaluate a function, consider the following:
+- Which variables are present in my function?
+- What is the ordering of variables? (note: it never changes!) 
 
 ## Methods
 
