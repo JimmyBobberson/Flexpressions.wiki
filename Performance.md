@@ -30,4 +30,4 @@ Gradient Vector                | 10,000 ops | Per Op: 1960.00 Bytes
 
 ## Battery Code
 
-I did not write the testbenches; they are totally AI-generated. See Tests.cs in the repository if you're curious what is actually running behind the scenes. 
+I did not write the testbenches; they are totally AI-generated (lazily so). See Tests.cs in the repository if you're curious what is actually running behind the scenes. 
