@@ -32,4 +32,4 @@ Here's exactly what happens:
 
 5. Finally, we have to add a polynomial with a double. This double can easily become a monomial with coefficient 1 and no variables, and then we repeat the process from the previous step. We finally end up with `4x^3 + 9x^2 + 2x + 1.`
 
-Nothing crazy is going on in the background. The only thing to note is that operations between expressions with Whiteboard do create new expressions (the original expressions are unmodified). This aligns with how math generally works and has its own technical benefits but is also the main performance overhead associated with Flexpressions.
+Nothing crazy is going on in the background. The only thing to note is that operations between expressions with Whiteboard do create new expressions (the original expressions are unmodified). This aligns with how math generally works and has its own technical benefits but also is the core performance burden associated with Flexpressions.
