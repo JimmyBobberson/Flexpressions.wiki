@@ -48,7 +48,9 @@ The Function class provides static access to some common functions. All of the f
 
 | Parameter | type | get | set |
 | :--- |:---|:--- |:--- |
-| Expression | [[Polynomial (PolyEx)]] | Access the polynomial associated with `this`. | Change the polynomial associated with `this`. |
+| Expression | [[Polynomial (PolyEx)]] | Access the polynomial associated with `this`. | Set the polynomial associated with `this`. |
+| NumVars | `int` | Access the number of variables `this` function is dependent on. | n/a |
+| Name | `string` | Access the name associated with `this`. | Set the name associated with `this`. |
 
 ## Methods
 
