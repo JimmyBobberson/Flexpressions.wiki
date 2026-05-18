@@ -46,5 +46,9 @@ The Function class provides static access to some common functions. All of the f
 
 ## Parameters
 
+| Parameter | type | get | set |
+| :--- |:---|:--- |:--- |
+| Expression | [[Polynomial (PolyEx)]] | | Access the polynomial associated with `this`. | | Change the polynomial associated with `this`. |
+
 ## Methods
 
