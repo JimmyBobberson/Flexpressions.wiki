@@ -67,9 +67,10 @@ The Function class provides static access to some common functions. All of the f
 | Parameter | Type | get | set |
 | :--- |:---|:--- |:--- |
 | Expression | `PolyEx` | Access the [[Polynomial (PolyEx)]]associated with `this`. | Set the polynomial associated with `this`. |
-| NumVars | `int` | Access the number of variables `this` function is dependent on. | n/a |
+| NumVariables | `int` | Access the number of variables `this` function is dependent on. | n/a |
 | Name | `string` | Access the name associated with `this`. | Set the name associated with `this`. |
-| Signature | `string` | Access this function's signature as a string, i.e. `"f(x)"`. |
+| Signature | `string` | Access this function's signature as a string, i.e. `"f(x)"`. | n/a |
+| Variables | `Flex[]` | Create an array which contains each variable present in the function, in appropriate sorted order | n/a |
 
 
 ## Operators
@@ -84,7 +85,7 @@ double this[params double[] inputs]
 
 `inputs` accepts a variable number of inputs. If the number of inputs does not match `NumVars`, an `ArgumentException` will be thrown. 
 
-`inputs` takes inputs in the order of variables defined by [[Flex Variables]], omitting the variables not present in the function. The idea is to input variables just as you would write it on a whiteboard. If you have a function $f(z) = z^3$, you only need to pass in the value for z, and must neglect all other variables, since the function only depends on z. Likewise, if you have a function $f(x, y) = x + y$, you only need to pass in x and y, and should pretend no other variables exist.
+`inputs` takes inputs in the order of variables defined by [[Flex Variables]], omitting the variables not present in the function. The idea is to input variables just as you would write it on a whiteboard. If you have a function $f(z) = z^3$, you only need to pass in the value for $z$, and must neglect all other variables, since the function only depends on $z$. Likewise, if you have a function $f(x, y) = x + y$, you only need to pass in $x$ and $y$, and should pretend no other variables exist.
 
 ```
 Function cube = Flex.z ^ 3;
@@ -127,8 +128,8 @@ When calling the array index operator to evaluate a function, consider the follo
 
 | Method | Return Type | Returns | 
 | :--- | :--- |:--- |
-| `ToString()` | `string` | A string representing the function equation `"f(x) = x^2"` |
-| `ExpressOutput(params double[] inputs)` | `string` | A `string` representing the function equation at a specific point |
+| `ToString()` | `string` | A string representing the function equation, e.g. `"f(x) = x^2"` |
+| `ExpressOutput(params double[] inputs)` | `string` | A `string` representing the function equation at a specific point, e.g. `"f(2) = 4"` |
 
 _Note: For ExpressOutput, pass inputs as described for the array index operator `[]` (used for evaluating a function) _
 
