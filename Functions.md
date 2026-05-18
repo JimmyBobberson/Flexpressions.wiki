@@ -120,9 +120,11 @@ When calling the array index operator to evaluate a function, consider the follo
 
 | Method | Return Type | Returns | 
 | :--- | :--- |:--- |
-| `Differentiate([Flex changeInVariable], [int order])` | `Function` | this `Function` as the higher-order derivative or partial derivative of itself prior to the function call, with respect to `changeInVariable` (mutates this). Omitting `order` uses 1, and omitting `changeInVariable` uses the first variable present in the function based on sorted order (convenient for single variable functions) |
-| `Derivative([Flex changeInVariable], [int order])` | `Function` | A new `Function` which is the higher-order derivative or partial derivative of this `Function` with respect to `changeInVariable`. Omitting `order` uses 1, and omitting `changeInVariable` uses the first variable present in the function based on sorted order (convenient for single variable functions) |
+| `Differentiate([Flex changeInVariable], [int order])` | `Function` | this `Function` as the higher-order derivative or partial derivative of itself prior to the function call, with respect to `changeInVariable` (mutates this). |
+| `Derivative([Flex changeInVariable], [int order])` | `Function` | A new `Function` which is the higher-order derivative or partial derivative of this `Function` with respect to `changeInVariable`. |
 | `Gradient()` | `Function[]` | An array of `Functions` where each element is a derivative of this `Function` with respect to one of the variables it contains, following standard variable ordering |
+
+Optional parameters for differentiation methods: Omitting `order` uses 1 (finds the first derivative), and omitting `changeInVariable` uses the first variable present in the function based on sorted order (convenient for single variable functions). 
 
 ### String Methods
 
