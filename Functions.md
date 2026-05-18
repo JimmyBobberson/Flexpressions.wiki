@@ -4,7 +4,7 @@
 public class Function
 ```
 
-A function holds a [[Polynomial (PolyEx)]] and can evaluate it at different points. Functions can also be differentiated and converted to string.
+A `Function` holds a [[Polynomial (PolyEx)]] and can evaluate it at different points. `Function`s can also be differentiated and converted to strings.
 
 ## Quickstart
 
@@ -53,6 +53,7 @@ The Function class provides static access to some common functions. All of the f
 | Expression | `PolyEx` | Access the [[Polynomial (PolyEx)]]associated with `this`. | Set the polynomial associated with `this`. |
 | NumVars | `int` | Access the number of variables `this` function is dependent on. | n/a |
 | Name | `string` | Access the name associated with `this`. | Set the name associated with `this`. |
+| Signature | `string` | Access this function's signature as a string, i.e. `"f(x)"`. |
 
 ### Function Evaluation
 
@@ -83,10 +84,7 @@ When calling the array index operator to evaluate a function, consider the follo
 
 | Method | Return Type | Returns | 
 | :--- | :--- |:--- |
-| `ExpressOutput(params double[] inputs)` | `string` | A `string` representing the function equation at a specific point |
 | `ContainsVariable(Flex variable)` | `bool` | `true` if the variable is present in this function, `false` otherwise |
-
-Note: For ExpressOutput, pass inputs as described for the array index operator `[]` (used for evaluating a function) 
 
 ### Calculus Methods
 
@@ -95,6 +93,15 @@ Note: For ExpressOutput, pass inputs as described for the array index operator `
 | `Derivative(Flex changeInVariable)` | `Function` | The derivative or partial derivative `Function` of this function with respect to `changeInVariable` |
 | `Derivative(int order, Flex changeInVariable)` | `Function` | The higher-order derivative or partial derivative of this `Function` with respect to `changeInVariable` |
 | `Gradient()` | `Function[]` | An array of `Function`s where each element is a derivative of this `Function` with respect to one of the variables it contains, following standard variable ordering |
+
+### String Methods
+
+| Method | Return Type | Returns | 
+| :--- | :--- |:--- |
+| `ToString()` | `string` | A string representing the function equation `"f(x) = x^2"` |
+| `ExpressOutput(params double[] inputs)` | `string` | A `string` representing the function equation at a specific point |
+
+Note: For ExpressOutput, pass inputs as described for the array index operator `[]` (used for evaluating a function) 
 
 ## Operators
 
