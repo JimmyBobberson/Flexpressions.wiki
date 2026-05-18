@@ -72,6 +72,18 @@ The Function class provides static access to some common functions. All of the f
 | Name | `string` | Access the name associated with `this`. | Set the name associated with `this`. |
 | Signature | `string` | Access this function's signature as a string, i.e. `"f(x)"`. |
 
+
+## Operators
+
+### Casts
+
+| From | To | Implicit/Explicit | Notes |
+| :--- | :--- |:--- | :--- |
+| `PolyEx` | `Function` | Implicit | Creates a new `Function` using the `PolyEx`|
+| `MonoEx` | `Function` | Implicit | Creates a new `Function` using the `MonoEx`|
+| `double` | `Function` | Implicit | Creates a new `Function` using the `double` as a `MonoEx`|
+| `Flex` | `Function` | Implicit | Creates a new `Function` using the `Flex` as a `MonoEx`|
+
 ### Function Evaluation
 
 Functions are evaluated using the array index operator `[]`:
@@ -94,6 +106,7 @@ double outputSum = cube[2] + plane[1,2];
 When calling the array index operator to evaluate a function, consider the following:
 - Which variables are present in my function?
 - What is the ordering of variables? (note: it never changes!) 
+
 
 ## Methods
 
@@ -119,17 +132,6 @@ When calling the array index operator to evaluate a function, consider the follo
 | `ExpressOutput(params double[] inputs)` | `string` | A `string` representing the function equation at a specific point |
 
 _Note: For ExpressOutput, pass inputs as described for the array index operator `[]` (used for evaluating a function) _
-
-## Operators
-
-### Casts
-
-| From | To | Implicit/Explicit | Notes |
-| :--- | :--- |:--- | :--- |
-| `PolyEx` | `Function` | Implicit | Creates a new `Function` using the `PolyEx`|
-| `MonoEx` | `Function` | Implicit | Creates a new `Function` using the `MonoEx`|
-| `double` | `Function` | Implicit | Creates a new `Function` using the `double` as a `MonoEx`|
-| `Flex` | `Function` | Implicit | Creates a new `Function` using the `Flex` as a `MonoEx`|
 
 # Implementation Stuff
 
