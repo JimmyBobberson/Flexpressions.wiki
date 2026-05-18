@@ -79,8 +79,23 @@ When calling the array index operator to evaluate a function, consider the follo
 
 ## Methods
 
-| Method | Return Type | Returns |
+### General Methods
+
+| Method | Return Type | Returns | 
 | :--- | :--- |:--- |
-| `ExpressOutput(params double[] inputs)` | `string` | A string representing the function equation at a specific point |
+| `ExpressOutput(params double[] inputs)` | `string` | A `string` representing the function equation at a specific point |
 | `ContainsVariable(Flex variable)` | `bool` | `true` if the variable is present in this function, `false` otherwise |
 
+Note: For ExpressOutput, pass inputs as described for the array index operator `[]` (used for evaluating a function) 
+
+### Calculus Methods
+
+| Method | Return Type | Returns | 
+| :--- | :--- |:--- |
+| `Derivative(Flex changeInVariable)` | `Function` | The derivative or partial derivative of this function with respect to changeInVariable |
+| `Derivative(int order, Flex changeInVariable)` | `Function` | The higher-order derivative or partial derivative of this function with respect to changeInVariable |
+| `Gradient()` | `Function[]` | An array of functions where each function is a derivative of this function with respect to one of the variable it contains, following standard variable ordering |
+
+## Operators
+
+### Casts
