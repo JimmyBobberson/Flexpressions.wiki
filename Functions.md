@@ -45,7 +45,7 @@ Function(MonoEx mono, [string functionName])
 Function(Function other)
 ```
 
-All constructors ultimately initialize the object with a [[Polynomial (PolyEx)]]. Constructors that do not pass a functionName will use a default name (f). The same applies for composition with Whiteboard. The copy constructor copies the name from the source Function.
+All constructors ultimately initialize the object with a [[Polynomial (PolyEx)]]. Constructors that do not pass a functionName will use a default name. The same applies for composition with Whiteboard. The copy constructor copies the name from the source Function.
 
 ### Static Construction
 
