@@ -28,7 +28,7 @@ Here's exactly what happens:
 
 3. We now have a bunch of terms being added together, so go left to right. The first two monomials are added, producing the polynomial `4x^3 + 9x^2`. 
 
-4. Now we have to add the monomial `2x` with the polynomial `4x^3 + 9x^2`. Internally, we just check if the operation involves like terms. If not, just add it to the appropriate position _(sorting doesn't actually happen yet)_. We now have a new polynomial `4x^3 + 9x^2 + 2x`.
+4. Now we have to add the monomial `2x` with the polynomial `4x^3 + 9x^2`. Internally, we just check if the operation involves like terms. If not, just add it to the appropriate position _(sorting doesn't actually happen yet, but that's unimportant, and the expression was written in a sorted manner anyways)_. We now have a new polynomial `4x^3 + 9x^2 + 2x`.
 
 5. Finally, we have to add a polynomial with a double. This double can easily become a monomial with coefficient 1 and no variables, and then we repeat the process from the previous step. We finally end up with `4x^3 + 9x^2 + 2x + 1.`
 
