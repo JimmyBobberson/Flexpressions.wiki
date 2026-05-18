@@ -30,7 +30,7 @@ All constructors ultimately initialize the object with a [[Polynomial (PolyEx)]]
 
 The Function class also provides static access to some common functions:
 
-| Member / Method | Return Type | Description / Math Equivalent |
+| Static Member/Method | Return Type | Description / Math Equivalent |
 | :--- | :--- | :--- |
 | `Zero` | `Function` | A constant function yielding `0`. |
 | `Linear` | `Function` | A standard 1D linear function ($f(x) = x$). |
